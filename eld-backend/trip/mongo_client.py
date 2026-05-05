@@ -12,7 +12,7 @@ _db = None
 def get_db():
     global _client, _db
     if _db is None:
-        uri = getattr(settings, 'MONGO_URI', 'mongodb://localhost:27017/eld_db')
+        uri = getattr(settings, 'MONGO_URI', 'mongodb+srv://ugolandoc_db_user:gOqvwqY7tOVILG0K@cluster0.18earp0.mongodb.net/')
         try:
             _client = MongoClient(uri, serverSelectionTimeoutMS=3000)
             _client.server_info()  # test connection

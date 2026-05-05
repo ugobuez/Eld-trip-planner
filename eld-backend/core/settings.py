@@ -9,8 +9,10 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = os.getenv('SECRET_KEY', 'django-insecure-eld-trip-planner-secret-key-change-in-production')
 DEBUG = os.getenv('DEBUG', 'True') == 'True'
 
-# Allow all hosts in dev; production should restrict this
-ALLOWED_HOSTS = ['*']
+
+ALLOWED_HOSTS = [
+    "eld-trip-planner-oqln.onrender.com"
+]
 
 INSTALLED_APPS = [
     'django.contrib.admin',
@@ -105,7 +107,7 @@ CORS_ALLOW_METHODS = [
 ]
 
 # ─── MongoDB ──────────────────────────────────────────────────────────────────
-MONGO_URI = os.getenv('MONGO_URI', 'mongodb://localhost:27017/eld_db')
+MONGO_URI = os.getenv('MONGO_URI', 'mongodb+srv://ugolandoc_db_user:gOqvwqY7tOVILG0K@cluster0.18earp0.mongodb.net/')
 
 # ─── DRF ──────────────────────────────────────────────────────────────────────
 REST_FRAMEWORK = {
